@@ -1,0 +1,374 @@
+
+
+{
+  "Hello": {
+    "def": "A greeting used to begin a conversation.",
+    "formula": "N/A",
+    "example": "Example: Saying 'Hello' when meeting someone."
+  },
+    "mean": {
+    "def": "The mean is the average of a set of numbers.",
+    "formula": "Mean = Σx / n",
+    "example": "Example: For [2, 4, 6], Mean = (2+4+6)/3 = 4"
+  },
+  "median": {
+    "def": "The median is the middle value in a sorted list.",
+    "formula": "If n is odd: Median = x_{(n+1)/2}, If n is even: Median = (x_{n/2} + x_{(n/2)+1})/2",
+    "example": "Example: For [3, 1, 4], sorted [1, 3, 4], Median = 3"
+  },
+    "mode": {
+        "def": "The mode is the most frequently occurring value.",
+        "formula": "Mode = value with highest frequency",
+        "example": "Example: For [1, 2, 2, 3], Mode = 2"
+    },
+  "variance": {
+    "def": "Variance measures the spread of data points around the mean.",
+    "formula": "Variance = Σ(x - μ)² / n (for population) or Σ(x - x̄)² / (n-1) (for sample)",
+    "example": "Example: For [2, 4, 6], mean=4, Variance = [(2-4)² + (4-4)² + (6-4)²]/3 = 8/3 ≈ 2.67"
+  },
+  "standard_deviation": {
+    "def": "Standard deviation is the square root of variance, indicating data spread.",
+    "formula": "SD = √(Variance)",
+    "example": "Example: For variance 2.67, SD ≈ 1.63"
+  },
+  "range": {
+    "def": "Range is the difference between the maximum and minimum values.",
+    "formula": "Range = Max - Min",
+    "example": "Example: [1, 3, 7, 9] → Range = 9 - 1 = 8"
+  },
+  "semi inter quartile range": {
+    "def": "IQR is the range of the middle 50% of data, from Q1 to Q3.",
+    "formula": "IQR = Q3 - Q1",
+    "example": "Example: Data [1, 3, 5, 7, 9], Q1=3, Q3=7, IQR=4"
+  },
+  "coefficient_of_variation": {
+    "def": "CV measures relative variability as a percentage.",
+    "formula": "CV = (SD / Mean) * 100%",
+    "example": "Example: Mean=50, SD=10, CV=20%"
+  },
+  "skewness": {
+    "def": "Skewness measures the asymmetry of the data distribution.",
+    "formula": "Skewness = [Σ(x - μ)³ / n] / SD³",
+    "example": "Example: For symmetric data, skewness ≈ 0"
+  },
+  "kurtosis": {
+    "def": "Kurtosis measures the 'tailedness' of the distribution.",
+    "formula": "Kurtosis = [Σ(x - μ)⁴ / n] / SD⁴ - 3",
+    "example": "Example: Normal distribution has kurtosis = 0"
+  },
+  "percentile": {
+    "def": "Percentile indicates the value below which a given percentage of data falls.",
+    "formula": "P_k = (k/100)(n+1)th value (interpolation method)",
+    "example": "Example: 50th percentile is the median"
+  },
+  "quartile": {
+    "def": "Quartiles divide data into four equal parts.",
+    "formula": "Q1 = 25th percentile, Q2 = 50th (median), Q3 = 75th",
+    "example": "Example: Data [1,2,3,4,5], Q1=2, Q2=3, Q3=4"
+  },
+  "decile": {
+    "def": "Deciles divide data into ten equal parts.",
+    "formula": "D_k = kth decile",
+    "example": "Example: 5th decile is the median"
+  },
+  "probability": {
+    "def": "Probability is the likelihood of an event occurring.",
+    "formula": "P(A) = Number of favorable outcomes / Total outcomes",
+    "example": "Example: Rolling a 6 on a die: P=1/6"
+  },
+  "conditional_probability": {
+    "def": "Probability of A given B has occurred.",
+    "formula": "P(A|B) = P(A ∩ B) / P(B)",
+    "example": "Example: P(Rain|Cloudy) = P(Rain and Cloudy)/P(Cloudy)"
+  },
+  "bayes_theorem": {
+    "def": "Updates probability based on new evidence.",
+    "formula": "P(A|B) = [P(B|A) P(A)] / P(B)",
+    "example": "Example: Used in medical testing for disease probability"
+  },
+  "addition_rule": {
+    "def": "Probability of A or B occurring.",
+    "formula": "P(A ∪ B) = P(A) + P(B) - P(A ∩ B)",
+    "example": "Example: P(Heads or Tails) = 1"
+  },
+  "multiplication_rule": {
+    "def": "Probability of A and B occurring.",
+    "formula": "P(A ∩ B) = P(A) P(B|A)",
+    "example": "Example: P(Two heads) = (1/2)(1/2) = 1/4"
+  },
+  "binomial_probability": {
+    "def": "Probability of k successes in n trials.",
+    "formula": "P(X=k) = C(n,k) p^k (1-p)^{n-k}",
+    "example": "Example: n=5, p=0.5, k=3: P=10*(0.5)^5"
+  },
+  "poisson_probability": {
+    "def": "Probability of k events in a fixed interval.",
+    "formula": "P(X=k) = e^{-λ} λ^k / k!",
+    "example": "Example: λ=2, k=1: P ≈ 0.271"
+  },
+  "normal_distribution_pdf": {
+    "def": "Probability density function for normal distribution.",
+    "formula": "f(x) = (1/(σ√(2π))) e^{-(x-μ)²/(2σ²)}",
+    "example": "Example: Standard normal: μ=0, σ=1"
+  },
+  "z_score": {
+    "def": "Standardized score indicating deviation from mean.",
+    "formula": "Z = (x - μ) / σ",
+    "example": "Example: x=70, μ=60, σ=10, Z=1"
+  },
+  "central_limit_theorem": {
+    "def": "Sample means approach normal distribution as n increases.",
+    "formula": "X̄ ~ N(μ, σ²/n)",
+    "example": "Example: For large n, sample mean is normally distributed"
+  },
+  "confidence_interval_mean": {
+    "def": "Range likely to contain the true population mean.",
+    "formula": "CI = x̄ ± z (σ/√n) or x̄ ± t (s/√n)",
+    "example": "Example: 95% CI for mean with z=1.96"
+  },
+  "margin_of_error": {
+    "def": "Half-width of the confidence interval.",
+    "formula": "ME = z (σ/√n)",
+    "example": "Example: For 95% CI, ME ≈ 1.96 σ/√n"
+  },
+  "sample_size": {
+    "def": "Number of observations needed for desired precision.",
+    "formula": "n = (z σ / E)²",
+    "example": "Example: E=5, σ=10, z=1.96, n≈15.37"
+  },
+  "t_distribution": {
+    "def": "Distribution for small samples, similar to normal.",
+    "formula": "t = (x̄ - μ) / (s/√n)",
+    "example": "Example: Used when σ is unknown"
+  },
+  "chi_square_test": {
+    "def": "Tests goodness of fit or independence.",
+    "formula": "χ² = Σ (O - E)² / E",
+    "example": "Example: Compare observed vs expected frequencies"
+  },
+  "f_test": {
+    "def": "Compares variances of two populations.",
+    "formula": "F = s1² / s2²",
+    "example": "Example: Test if two groups have equal variances"
+  },
+  "anova_f_statistic": {
+    "def": "Tests differences among group means.",
+    "formula": "F = (MSB / MSW)",
+    "example": "Example: MSB = between-group variance, MSW = within-group"
+  },
+  "correlation_coefficient": {
+    "def": "Measures linear relationship between two variables.",
+    "formula": "r = Σ((x-x̄)(y-ȳ)) / √[Σ(x-x̄)² Σ(y-ȳ)²]",
+    "example": "Example: r=1 perfect positive, r=-1 perfect negative"
+  },
+  "regression_line": {
+    "def": "Equation predicting y from x.",
+    "formula": "y = a + bx, where b = r (sy/sx), a = ȳ - b x̄",
+    "example": "Example: Slope b indicates change in y per unit x"
+  },
+  "r_squared": {
+    "def": "Proportion of variance explained by the model.",
+    "formula": "R² = 1 - (SS_res / SS_tot)",
+    "example": "Example: R²=0.8 means 80% variance explained"
+  },
+  "least_squares": {
+    "def": "Method to minimize sum of squared residuals.",
+    "formula": "Minimize Σ(y - ŷ)²",
+    "example": "Example: Used in linear regression"
+  },
+  "multiple_regression": {
+    "def": "Predicts y using multiple x variables.",
+    "formula": "y = b0 + b1x1 + b2x2 + ...",
+    "example": "Example: Coefficients show partial effects"
+  },
+  "logistic_regression": {
+    "def": "Models binary outcomes using logistic function.",
+    "formula": "P(Y=1) = 1 / (1 + e^{-(b0 + b1x)})",
+    "example": "Example: Odds ratio = e^b1"
+  },
+  "time_series_components": {
+    "def": "Decomposes series into trend, seasonal, cyclical, irregular.",
+    "formula": "Y = T + S + C + I",
+    "example": "Example: Additive model for sales data"
+  },
+  "moving_average": {
+    "def": "Smoothes data by averaging over periods.",
+    "formula": "MA_t = (Y_{t-1} + Y_t + Y_{t+1}) / 3",
+    "example": "Example: 3-period MA reduces noise"
+  },
+  "exponential_smoothing": {
+    "def": "Weighted average with emphasis on recent data.",
+    "formula": "S_t = α Y_t + (1-α) S_{t-1}",
+    "example": "Example: α=0.3 for moderate smoothing"
+  },
+  "arima_model": {
+    "def": "AutoRegressive Integrated Moving Average for forecasting.",
+    "formula": "ARIMA(p,d,q)",
+    "example": "Example: p=autoregressive, d=differencing, q=moving average"
+  },
+  "covariance": {
+    "def": "Measures how two variables change together.",
+    "formula": "Cov(X,Y) = Σ((x-x̄)(y-ȳ)) / n",
+    "example": "Example: Positive cov means variables move together"
+  },
+  "spearman_rank_correlation": {
+    "def": "Non-parametric measure of monotonic relationship.",
+    "formula": "ρ = 1 - (6 Σ d_i²) / (n(n²-1))",
+    "example": "Example: d_i = rank difference"
+  },
+  "kendall_tau": {
+    "def": "Non-parametric correlation based on concordant pairs.",
+    "formula": "τ = (C - D) / (C + D)",
+    "example": "Example: C=concordant, D=discordant pairs"
+  },
+  "geometric_mean": {
+    "def": "Mean of products, useful for rates.",
+    "formula": "GM = (x1 x2 ... xn)^{1/n}",
+    "example": "Example: Growth rates: GM of 1.1 and 1.2 is ≈1.15"
+  },
+  "harmonic_mean": {
+    "def": "Reciprocal of arithmetic mean of reciprocals.",
+    "formula": "HM = n / Σ(1/x_i)",
+    "example": "Example: Speeds: HM of 60 and 40 is 48"
+  },
+  "weighted_mean": {
+    "def": "Mean where values have different weights.",
+    "formula": "Weighted Mean = Σ(w_i x_i) / Σ w_i",
+    "example": "Example: Grades with credits"
+  },
+  "trimmed_mean": {
+    "def": "Mean after removing outliers.",
+    "formula": "Trim p% from each end, then average",
+    "example": "Example: 10% trimmed mean reduces outlier impact"
+  },
+  "winsorized_mean": {
+    "def": "Replaces outliers with nearest non-outlier values.",
+    "formula": "Replace extreme values, then average",
+    "example": "Example: Robust to outliers"
+  },
+  "population_variance": {
+    "def": "Variance for entire population.",
+    "formula": "σ² = Σ(x - μ)² / N",
+    "example": "Example: Divided by N, not n-1"
+  },
+  "sample_variance": {
+    "def": "Variance for sample data.",
+    "formula": "s² = Σ(x - x̄)² / (n-1)",
+    "example": "Example: Unbiased estimator"
+  },
+  "standard_error": {
+    "def": "Standard deviation of the sampling distribution.",
+    "formula": "SE = σ / √n",
+    "example": "Example: Smaller SE with larger n"
+  },
+  "point_estimate": {
+    "def": "Single value estimate of a parameter.",
+    "formula": "e.g., x̄ for μ",
+    "example": "Example: Sample mean as estimate of population mean"
+  },
+  "hypothesis_testing": {
+    "def": "Procedure to test claims about populations.",
+    "formula": "H0: null, H1: alternative, then test statistic",
+    "example": "Example: Reject H0 if p-value < α"
+  },
+  "p_value": {
+    "def": "Probability of observing data if null is true.",
+    "formula": "P(data | H0)",
+    "example": "Example: p<0.05 suggests significance"
+  },
+  "type_i_error": {
+    "def": "Rejecting true null hypothesis.",
+    "formula": "α = P(Type I)",
+    "example": "Example: False positive"
+  },
+  "type_ii_error": {
+    "def": "Failing to reject false null.",
+    "formula": "β = P(Type II)",
+    "example": "Example: False negative"
+  },
+  "power_of_test": {
+    "def": "Probability of correctly rejecting false null.",
+    "formula": "Power = 1 - β",
+    "example": "Example: Higher with larger effect size"
+  },
+  "one_sample_z_test": {
+    "def": "Tests if sample mean differs from known population mean.",
+    "formula": "Z = (x̄ - μ) / (σ/√n)",
+    "example": "Example: σ known"
+  },
+  "one_sample_t_test": {
+    "def": "Tests sample mean vs population mean, σ unknown.",
+    "formula": "t = (x̄ - μ) / (s/√n)",
+    "example": "Example: df = n-1"
+  },
+  "two_sample_z_test": {
+    "def": "Compares means of two populations with known σ.",
+    "formula": "Z = (x̄1 - x̄2) / √(σ1²/n1 + σ2²/n2)",
+    "example": "Example: Independent samples"
+  },
+  "two_sample_t_test": {
+    "def": "Compares means, σ unknown.",
+    "formula": "t = (x̄1 - x̄2) / √(s_p² (1/n1 + 1/n2))",
+    "example": "Example: Equal variances assumed"
+  },
+  "paired_t_test": {
+    "def": "Tests differences in paired data.",
+    "formula": "t = d̄ / (s_d / √n)",
+    "example": "Example: Before-after measurements"
+  },
+  "chi_square_goodness_of_fit": {
+    "def": "Tests if observed frequencies match expected.",
+    "formula": "χ² = Σ (O_i - E_i)² / E_i",
+    "example": "Example: Die fairness test"
+  },
+  "chi_square_test_of_independence": {
+    "def": "Tests association between categorical variables.",
+    "formula": "χ² = Σ Σ (O_ij - E_ij)² / E_ij",
+    "example": "Example: Contingency table"
+  },
+  "mann_whitney_u_test": {
+    "def": "Non-parametric test for two independent samples.",
+    "formula": "U = n1 n2 + n1(n1+1)/2 - R1",
+    "example": "Example: Compares medians"
+  },
+  "wilcoxon_signed_rank_test": {
+    "def": "Non-parametric paired test.",
+    "formula": "W = Σ ranks of positive differences",
+    "example": "Example: Tests if median difference is zero"
+  },
+  "kruskal_wallis_test": {
+    "def": "Non-parametric ANOVA for multiple groups.",
+    "formula": "H = (12/N(N+1)) Σ (R_i² / n_i) - 3(N+1)",
+    "example": "Example: Compares medians across groups"
+  },
+  "friedman_test": {
+    "def": "Non-parametric repeated measures ANOVA.",
+    "formula": "χ²_r = (12/nk(k+1)) Σ R_j² - 3n(k+1)",
+    "example": "Example: For k treatments on n subjects"
+  },
+  "one_way_anova": {
+    "def": "Tests differences in means across groups.",
+    "formula": "F = MSB / MSW",
+    "example": "Example: Multiple group comparison"
+  },
+  "two_way_anova": {
+    "def": "Tests effects of two factors and interaction.",
+    "formula": "F for main effects and interaction",
+    "example": "Example: Factorial design"
+  },
+  "post_hoc_tests": {
+    "def": "Follow-up tests after ANOVA to find differences.",
+    "formula": "e.g., Tukey's HSD",
+    "example": "Example: Identifies which groups differ"
+  },
+  "factorial_experiment": {
+    "def": "Design with multiple factors at different levels.",
+    "formula": "Total combinations = product of levels",
+    "example": "Example: 2x3 design has 6 treatments"
+  },
+  "randomized_block_design": {
+    "def": "Controls for variability by blocking.",
+    "formula": "Y_ij = μ + τ_i + β_j + ε_ij",
+    "example": "Example: Blocks are similar experimental units"
+  }
+}
